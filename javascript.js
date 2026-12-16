@@ -8,7 +8,7 @@ griglia.appendChild(elementodiv)
     elementodiv.style.width = dimensione+"px"
     elementodiv.style.height = dimensione+"px"
 
-let opacita = 0
+let passaggi = 0
 
 
     elementodiv.addEventListener("mouseenter", function(){
@@ -24,12 +24,12 @@ let colore = `rgb(${red}, ${green}, ${blue})`
    
 else {
  
- opacita = opacita + 0.1
- if (opacita > 1) {
-    opacita = 1
+ passaggi = passaggi + 1
+ if (passaggi > 10) {
+    passaggi = 10
  }
- elementodiv.style.opacity = opacita
-  elementodiv.style.backgroundColor = "black"
+ 
+  elementodiv.style.backgroundColor = `rgba(0, 0, 0, ${passaggi /10})`
 }})
 }
 }
