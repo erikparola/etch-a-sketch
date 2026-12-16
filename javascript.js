@@ -8,8 +8,12 @@ griglia.appendChild(elementodiv)
     elementodiv.style.width = dimensione+"px"
     elementodiv.style.height = dimensione+"px"
 elementodiv.addEventListener("mouseenter", function(){
-    elementodiv.style.backgroundColor = "black"
-
+   
+    let red = Math.floor(Math.random() * 256)
+let green = Math.floor(Math.random() * 256)
+let blue = Math.floor(Math.random() * 256)
+let colore = `rgb(${red}, ${green}, ${blue})`
+ elementodiv.style.backgroundColor = colore
 })
 
 }
